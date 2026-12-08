@@ -1,0 +1,4 @@
+MyInfo
+Name: Bam
+First name:Sonny
+mail: bbla@gmail.com
